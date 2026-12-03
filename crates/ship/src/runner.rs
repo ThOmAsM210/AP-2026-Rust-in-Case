@@ -152,7 +152,7 @@ mod tests {
     use protocol::{Action, EndReason, Rejection, SunkReason};
 
     use super::*;
-    use crate::adapter::tests::{afloat_view, open_sea};
+    use crate::test_utils::{afloat_view, open_sea};
 
     fn welcome() -> Inbound {
         AdmiraltyToShip::Welcome {
