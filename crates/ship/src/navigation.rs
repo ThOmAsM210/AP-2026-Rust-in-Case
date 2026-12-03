@@ -9,3 +9,6 @@
 //!
 //! Pure functions of the map, the wind and the known positions: no channels,
 //! no clock. All hex arithmetic comes from the shared geometry library.
+
+mod moves;
+mod path;
